@@ -1,0 +1,12 @@
+[submodule "labs/khitan-small-script"]
+	path = labs/khitan-small-script
+	url = https://github.com/KubaFracek/khitan-small-script-decipherment-lab.git
+[submodule "labs/linear-a"]
+	path = labs/linear-a
+	url = https://github.com/KubaFracek/linear-a-decipherment-lab.git
+[submodule "labs/byblos"]
+	path = labs/byblos
+	url = https://github.com/KubaFracek/byblos-decipherment-lab.git
+[submodule "labs/rongorongo"]
+	path = labs/rongorongo
+	url = https://github.com/KubaFracek/rongorongo-decipherment-lab.git

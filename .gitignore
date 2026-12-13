@@ -7,7 +7,7 @@ venv/
 .env
 .DS_Store
 Thumbs.db
-labs/
+# labs/ is tracked via git submodules
 *.egg-info/
 .pytest_cache/
 .mypy_cache/
