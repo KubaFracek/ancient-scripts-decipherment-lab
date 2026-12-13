@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Kuba Fracek / Ancient Scripts Decipherment Lab
+Copyright (c) 2026 Kuba Fracek
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,18 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-## Third-Party Font Licences (SIL Open Font License 1.1)
-
-The authentic epigraphic fonts rendered by `src/render_master_atlas.py` and
-shipped in the four sibling laboratories remain under their original SIL OFL 1.1
-licences:
-
-- BabelStone Khitan Small Linear (Andrew West)
-- Noto Sans Linear A (Google Fonts)
-- MarkByblosScript / MarkRongoRongo (ClueSurf)
-
-Do not sell the fonts by themselves. See each laboratory's `LICENSE` and
-`assets/fonts/` for the full OFL text and required attributions.

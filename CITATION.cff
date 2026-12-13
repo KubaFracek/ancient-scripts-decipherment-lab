@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite it as below.
+type: software
+title: "Ancient Scripts Decipherment Lab — Master Research Hub"
+authors:
+  - family-names: Fracek
+    given-names: Kuba
+repository-code: "https://github.com/KubaFracek/ancient-scripts-decipherment-lab"
+url: "https://github.com/KubaFracek/ancient-scripts-decipherment-lab"
+abstract: >-
+  Master Research Hub linking four blind-validated computational decipherment labs: Khitan Small Script, Minoan Linear A, Byblos Pseudo-Hieroglyphic, and Rongorongo.
+keywords:
+  - computational-linguistics
+  - decipherment
+  - epigraphy
+  - historical-linguistics
+  - reproducible-research
+  - linear-a
+  - khitan
+  - rongorongo
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-13"
