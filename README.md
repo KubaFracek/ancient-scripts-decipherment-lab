@@ -6,7 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
 [![CI](https://github.com/KubaFracek/ancient-scripts-decipherment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/KubaFracek/ancient-scripts-decipherment-lab/actions/workflows/ci.yml)
 [![Cite this repository](https://img.shields.io/badge/cite-CITATION.cff-9cf.svg)](CITATION.cff)
-[![Codex setup](https://img.shields.io/badge/Codex-setup-087F73.svg)](#work-with-codex)
+[![Agent setup](https://img.shields.io/badge/Agent-setup-087F73.svg)](#work-with-an-agent)
 
 What can we learn from an inscription before we can read it? These four Python projects use repeated sequences, numerical totals and parallel texts to test hypotheses about writing systems.
 
@@ -33,14 +33,14 @@ Start with [tablet d](https://github.com/KubaFracek/byblos-decipherment-lab/tree
 
 The same distinction matters across the collection. A model can predict where a sign occurs while its sound and meaning remain open. Each report documents its own controls and limitations.
 
-## Work with Codex
+## Work with an agent
 
-[Open Codex](https://chatgpt.com/codex/) · [Cloud setup](https://learn.chatgpt.com/docs/cloud) · [Agent instructions](AGENTS.md)
-
-Connect GitHub in Codex and grant access to `KubaFracek/ancient-scripts-decipherment-lab`, or open a local clone in the Codex app. Try this read-only task in a new chat.
+1. Give your agent read access to [this GitHub repository](https://github.com/KubaFracek/ancient-scripts-decipherment-lab) or open a local clone in its workspace.
+2. Ask it to read [AGENTS.md](AGENTS.md). If your tool cannot open files, attach the instructions and the files needed for the task.
+3. Try this read-only prompt.
 
 ```text
-Open KubaFracek/ancient-scripts-decipherment-lab and read AGENTS.md.
+For KubaFracek/ancient-scripts-decipherment-lab, read AGENTS.md and limit this task to review only.
 Compare the four research questions in README.md with the linked experiments. List the evidence each experiment uses and flag any inaccessible sources. Make no changes.
 ```
 
