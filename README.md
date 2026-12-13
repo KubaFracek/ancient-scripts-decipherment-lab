@@ -4,6 +4,8 @@
 [![Labs](https://img.shields.io/badge/labs-4%20independent%20repos-8B1E1E.svg)](#directory-of-the-four-decipherment-laboratories)
 [![Reproducible](https://img.shields.io/badge/method-blind%20holdout%20%2B%20zero%20FP-brightgreen.svg)](#empirical-decipherability-frontier)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
+[![CI](https://github.com/KubaFracek/ancient-scripts-decipherment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/KubaFracek/ancient-scripts-decipherment-lab/actions/workflows/ci.yml)
+[![Cite this repository](https://img.shields.io/badge/cite-CITATION.cff-9cf.svg)](CITATION.cff)
 
 **Unified portal** for four fully reproducible, blind-validated computational epigraphy laboratories investigating four of the world's major undeciphered (or only partially deciphered) writing systems. Each laboratory is an independent GitHub repository with its own corpus, experiments, academic monograph plates, and frozen blind holdouts — this hub is the single entry point that lets you jump between them file-by-file.
 
