@@ -1,8 +1,15 @@
 # Ancient Scripts Decipherment Lab
 
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
+[![Labs](https://img.shields.io/badge/labs-4-brightgreen.svg)](#choose-a-research-question)
+[![Atlas](https://img.shields.io/badge/atlas-4%20scripts-orange.svg)](assets/master_four_scripts_atlas.png)
+[![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
+[![CI](https://github.com/KubaFracek/ancient-scripts-decipherment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/KubaFracek/ancient-scripts-decipherment-lab/actions/workflows/ci.yml)
+[![Cite this repository](https://img.shields.io/badge/cite-CITATION.cff-9cf.svg)](CITATION.cff)
+[![Codex setup](https://img.shields.io/badge/Codex-setup-087F73.svg)](#work-with-codex)
+
 What can we learn from an inscription before we can read it? These four Python projects use repeated sequences, numerical totals and parallel texts to test hypotheses about writing systems.
 
-[![CI](https://github.com/KubaFracek/ancient-scripts-decipherment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/KubaFracek/ancient-scripts-decipherment-lab/actions/workflows/ci.yml)
 [Comparative atlas](assets/master_four_scripts_atlas.png) · [Rebuild the atlas](#rebuild-the-atlas) · [Cite this project](CITATION.cff) · [Contribute](CONTRIBUTING.md)
 
 ## Choose a research question
@@ -25,6 +32,17 @@ Start with [tablet d](https://github.com/KubaFracek/byblos-decipherment-lab/tree
 3. **Check independence.** The earlier analysis already used tablets `c` and `d`. Testing a prediction on a new artifact would provide stronger evidence. See the [artifact split](https://github.com/KubaFracek/byblos-decipherment-lab/blob/main/data/processed/splits.json).
 
 The same distinction matters across the collection. A model can predict where a sign occurs while its sound and meaning remain open. Each report documents its own controls and limitations.
+
+## Work with Codex
+
+[Open Codex](https://chatgpt.com/codex/) · [Cloud setup](https://learn.chatgpt.com/docs/cloud) · [Agent instructions](AGENTS.md)
+
+Connect GitHub in Codex and grant access to `KubaFracek/ancient-scripts-decipherment-lab`, or open a local clone in the Codex app. Try this read-only task in a new chat.
+
+```text
+Open KubaFracek/ancient-scripts-decipherment-lab and read AGENTS.md.
+Compare the four research questions in README.md with the linked experiments. List the evidence each experiment uses and flag any inaccessible sources. Make no changes.
+```
 
 ## Rebuild the atlas
 
