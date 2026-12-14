@@ -188,10 +188,10 @@ def main() -> None:
     # Quantitative summary bullets
     ty = sy + bh + 22
     bullets_kh = [
-        ("Corpus & Blind Split:", "8 funerary epitaphs, 4,148 word blocks, 10,399 graphemes; 3 unseen epitaphs blind."),
-        ("Verified Breakthrough:", "Blind /ö,ü/ vs /o,u/ harmony split (ρ = 0.854, p = 0.001; vs Ōtake 2017 AUC = 0.857)."),
-        ("Epigraphic Resolution:", "U+18CD1 (#277) resolved 10/10 as ZWJ-stripped Kane #380 ligature qudug (Xiao Hudujin)."),
-        ("Frontier & Anchors:", "2-block Chinese titles 11.7× (p = 0.0066); Para-Mongolic > Basque/Finnish (p ≤ 0.025)."),
+        ("Corpus & 3 Blind Splits:", "19 Liao/Jin inscriptions (13,252 blocks, 33,318 signs); unseen Gao Shi & Daozong+Renyi."),
+        ("Blind Reading & WSD:", "99.0% sign coverage · 70.4% strict-blind semantic A+B (50→0 WSD errors; 85.7% Chinese parallels)."),
+        ("Phonological Laws:", "Blind /ö,ü/ split (4.36× MI; vs Ōtake AUC 0.857) & (C)V→VC overlap (72.7% non-i on Gao Shi)."),
+        ("Facsimile Audit (98/99):", "Blind RT2026 AUC 0.889/0.952; 4 facsimile-verified revisions (#318 *ne, #363 *cha, #204 *do, #141 *döl)."),
     ]
     for k, v in bullets_kh:
         draw.text((x0 + 20, ty), "• " + k, font=f_body_b, fill=INK)
