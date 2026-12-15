@@ -1,9 +1,10 @@
 # Ancient Scripts Decipherment Lab
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
-[![Labs](https://img.shields.io/badge/labs-5%20ancient%20scripts-1b5e20.svg)](#the-five-ancient-scripts)
+[![Labs](https://img.shields.io/badge/labs-6%20decipherment%20labs-1b5e20.svg)](#the-six-decipherment-labs)
 [![Khitan Breakthrough](https://img.shields.io/badge/Khitan-19%20inscriptions%20%C2%B7%2070.4%25%20blind-c8a24a.svg)](https://github.com/KubaFracek/khitan-small-script-decipherment-lab)
 [![Meroitic Lab](https://img.shields.io/badge/Meroitic-428%20inscriptions%20%C2%B7%2015--Lang%20NES%20z%3D%2B3.66-2a7b6f.svg)](https://github.com/KubaFracek/meroitic-decipherment-lab)
+[![Historical Ciphers Lab](https://img.shields.io/badge/Historical%20Ciphers-9%20benchmarks%20%C2%B7%2015%20unsolved%20archival-444444.svg)](https://github.com/KubaFracek/historical-cipher-decipherment-lab)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
 [![CI](https://github.com/KubaFracek/ancient-scripts-decipherment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/KubaFracek/ancient-scripts-decipherment-lab/actions/workflows/ci.yml)
 [![Cite](https://img.shields.io/badge/cite-CITATION.cff-9cf.svg)](CITATION.cff)
@@ -12,15 +13,16 @@
 
 ---
 
-## The Five Ancient Scripts
+## The Six Decipherment Labs
 
-| Script | Era & Language Family | Headline Verified Finding | Explore |
+| Script / Domain | Era & Language Family | Headline Verified Finding | Explore |
 | :--- | :--- | :--- | :--- |
 | **[1. Khitan Small Script](https://github.com/KubaFracek/khitan-small-script-decipherment-lab)** | Liao & Jin Empires (925–1234 CE) · Para-Mongolic | **19 inscriptions (13,252 blocks, 33,318 signs)** · **99.0%** sign coverage · **70.4%** strict-blind semantic reading (Reader v3 + WSD) · blind `/ö,ü/` split (`4.36×` MI) · **4 facsimile-verified revisions** to Róna-Tas (2026) | [Lab](https://github.com/KubaFracek/khitan-small-script-decipherment-lab) · [Final Report](https://github.com/KubaFracek/khitan-small-script-decipherment-lab/blob/main/REPORT_FINAL_CEILING_EXP22_26.md) · [Technical Note](https://github.com/KubaFracek/khitan-small-script-decipherment-lab/blob/main/docs/technical_notes/TECHNICAL_NOTE_RONA_TAS_2026.md) |
 | **[2. Minoan Linear A](https://github.com/KubaFracek/linear-a-decipherment-lab)** | Bronze Age Crete (~1800–1450 BCE) · Isolate | **1,884 inscriptions (59 sites)** · **91.2%** Linear B sign transfer confirmed · **27/27 (100%)** blind ritual libation syntax order · exact `KU-RO` sums | [Lab](https://github.com/KubaFracek/linear-a-decipherment-lab) · [Report](https://github.com/KubaFracek/linear-a-decipherment-lab/blob/main/REPORT.md) · [Glyphs](https://github.com/KubaFracek/linear-a-decipherment-lab/blob/main/assets/lineara_glyph_atlas_discoveries.png) |
 | **[3. Byblos Script](https://github.com/KubaFracek/byblos-decipherment-lab)** | Middle Bronze Age Lebanon (~1800–1500 BCE) · Syllabary | **43 artifacts (1,196 signs)** · proved ~100-sign CV syllabary (not an abjad) · Bronze Tablet `d` structural changepoint at lines 30\|31 (`p = 0.0006`) | [Lab](https://github.com/KubaFracek/byblos-decipherment-lab) · [Report](https://github.com/KubaFracek/byblos-decipherment-lab/blob/main/REPORT.md) · [Plates](https://github.com/KubaFracek/byblos-decipherment-lab/blob/main/assets/byblos_script_primer_plates.png) |
 | **[4. Rongorongo](https://github.com/KubaFracek/rongorongo-decipherment-lab)** | Rapa Nui / Easter Island · Logosyllabic | Parallel passage alternations on Tablets H & P · **Two-Condition Theorem** separating logograms & syllables · lunar calendar & triad signatures | [Lab](https://github.com/KubaFracek/rongorongo-decipherment-lab) · [Report](https://github.com/KubaFracek/rongorongo-decipherment-lab/blob/main/REPORT.md) · [Glyphs](https://github.com/KubaFracek/rongorongo-decipherment-lab/blob/main/assets/rongorongo_glyph_atlas_discoveries.png) |
 | **[5. Meroitic](https://github.com/KubaFracek/meroitic-decipherment-lab)** | Kingdom of Kush (~300 BCE–400 CE) · Northern East Sudanic | **428 clean inscriptions (8,110 tokens, 0% augmentation)** · blind morphology **AUC 0.933 / 0.902** · **15-language Rilly vs. Rowan showdown** (Nubian `#1–#6`, `z=+3.66, q=0.0075`; Rowan OCP `q=0.001`; Beja `#15`) · clean Procrustes AES (`AUC 0.742`) · Reader v5 (`82.2%` funerary, full 490w `REM 1003`) · **0** hallucinated royal words | [Lab](https://github.com/KubaFracek/meroitic-decipherment-lab) · [Monograph PDF](https://github.com/KubaFracek/meroitic-decipherment-lab/blob/main/Meroitic_Decipherment_Lab_Monograph_EXP00_EXP32.pdf) · [Wave 5 Report](https://github.com/KubaFracek/meroitic-decipherment-lab/blob/main/REPORT_WAVE5_EXP27_32.md) · [Plate 6](https://github.com/KubaFracek/meroitic-decipherment-lab/blob/main/assets/plate6_wave5_napatan_and_scaling.png) |
+| **[6. Historical Archival Ciphers](https://github.com/KubaFracek/historical-cipher-decipherment-lab)** | Europe (XV–XIX c.) · Diplomatic / Homophonic / Nomenclators (6 Languages) | **9 blind historical benchmarks (14,161 tokens)** — **6/6** mono/homophonic cracked blindly (Espagnol 1497 `91.1%`, Borg `89.0%`, Saint-Luc `88.6%`, Wąsowicz PL `86.2%`, Copiale `80.0%`, `7/9` blind 6-lang ID) · **100%** null stress (`0–20%`) · **15 unsolved archival targets (9,558 tokens)**: honest **`0/15` broken (`0%` FP)** + Sirtori 1604 `F3/B3` digraph binding (`89.4%`) & Nevers 1595 split-digit (`36.9%`) discoveries | [Lab](https://github.com/KubaFracek/historical-cipher-decipherment-lab) · [Monograph PDF](https://github.com/KubaFracek/historical-cipher-decipherment-lab/blob/main/Historical_Cipher_Decipherment_Lab_Monograph.pdf) · [Report](https://github.com/KubaFracek/historical-cipher-decipherment-lab/blob/main/REPORT.md) · [Plate 2](https://github.com/KubaFracek/historical-cipher-decipherment-lab/blob/main/assets/plate2_blind_benchmark_validation.png) |
 
 ---
 
