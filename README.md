@@ -1,8 +1,9 @@
 # Ancient Scripts Decipherment Lab
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
-[![Labs](https://img.shields.io/badge/labs-4%20ancient%20scripts-1b5e20.svg)](#the-four-ancient-scripts)
+[![Labs](https://img.shields.io/badge/labs-5%20ancient%20scripts-1b5e20.svg)](#the-five-ancient-scripts)
 [![Khitan Breakthrough](https://img.shields.io/badge/Khitan-19%20inscriptions%20%C2%B7%2070.4%25%20blind-c8a24a.svg)](https://github.com/KubaFracek/khitan-small-script-decipherment-lab)
+[![Meroitic Lab](https://img.shields.io/badge/Meroitic-428%20inscriptions%20%C2%B7%2015--Lang%20NES%20z%3D%2B3.66-2a7b6f.svg)](https://github.com/KubaFracek/meroitic-decipherment-lab)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
 [![CI](https://github.com/KubaFracek/ancient-scripts-decipherment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/KubaFracek/ancient-scripts-decipherment-lab/actions/workflows/ci.yml)
 [![Cite](https://img.shields.io/badge/cite-CITATION.cff-9cf.svg)](CITATION.cff)
@@ -11,7 +12,7 @@
 
 ---
 
-## The Four Ancient Scripts
+## The Five Ancient Scripts
 
 | Script | Era & Language Family | Headline Verified Finding | Explore |
 | :--- | :--- | :--- | :--- |
@@ -19,6 +20,7 @@
 | **[2. Minoan Linear A](https://github.com/KubaFracek/linear-a-decipherment-lab)** | Bronze Age Crete (~1800–1450 BCE) · Isolate | **1,884 inscriptions (59 sites)** · **91.2%** Linear B sign transfer confirmed · **27/27 (100%)** blind ritual libation syntax order · exact `KU-RO` sums | [Lab](https://github.com/KubaFracek/linear-a-decipherment-lab) · [Report](https://github.com/KubaFracek/linear-a-decipherment-lab/blob/main/REPORT.md) · [Glyphs](https://github.com/KubaFracek/linear-a-decipherment-lab/blob/main/assets/lineara_glyph_atlas_discoveries.png) |
 | **[3. Byblos Script](https://github.com/KubaFracek/byblos-decipherment-lab)** | Middle Bronze Age Lebanon (~1800–1500 BCE) · Syllabary | **43 artifacts (1,196 signs)** · proved ~100-sign CV syllabary (not an abjad) · Bronze Tablet `d` structural changepoint at lines 30\|31 (`p = 0.0006`) | [Lab](https://github.com/KubaFracek/byblos-decipherment-lab) · [Report](https://github.com/KubaFracek/byblos-decipherment-lab/blob/main/REPORT.md) · [Plates](https://github.com/KubaFracek/byblos-decipherment-lab/blob/main/assets/byblos_script_primer_plates.png) |
 | **[4. Rongorongo](https://github.com/KubaFracek/rongorongo-decipherment-lab)** | Rapa Nui / Easter Island · Logosyllabic | Parallel passage alternations on Tablets H & P · **Two-Condition Theorem** separating logograms & syllables · lunar calendar & triad signatures | [Lab](https://github.com/KubaFracek/rongorongo-decipherment-lab) · [Report](https://github.com/KubaFracek/rongorongo-decipherment-lab/blob/main/REPORT.md) · [Glyphs](https://github.com/KubaFracek/rongorongo-decipherment-lab/blob/main/assets/rongorongo_glyph_atlas_discoveries.png) |
+| **[5. Meroitic](https://github.com/KubaFracek/meroitic-decipherment-lab)** | Kingdom of Kush (~300 BCE–400 CE) · Northern East Sudanic | **428 clean inscriptions (8,110 tokens, 0% augmentation)** · blind morphology **AUC 0.933 / 0.902** · **15-language Rilly vs. Rowan showdown** (Nubian `#1–#6`, `z=+3.66, q=0.0075`; Rowan OCP `q=0.001`; Beja `#15`) · clean Procrustes AES (`AUC 0.742`) · Reader v5 (`82.2%` funerary, full 490w `REM 1003`) · **0** hallucinated royal words | [Lab](https://github.com/KubaFracek/meroitic-decipherment-lab) · [Monograph PDF](https://github.com/KubaFracek/meroitic-decipherment-lab/blob/main/Meroitic_Decipherment_Lab_Monograph_EXP00_EXP32.pdf) · [Wave 5 Report](https://github.com/KubaFracek/meroitic-decipherment-lab/blob/main/REPORT_WAVE5_EXP27_32.md) · [Plate 6](https://github.com/KubaFracek/meroitic-decipherment-lab/blob/main/assets/plate6_wave5_napatan_and_scaling.png) |
 
 ---
 
@@ -62,7 +64,7 @@ python src/render_github_showcase.py
 ## Credits & Font Licences
 
 - **Khitan Small Linear** — Andrew West / BabelStone (SIL OFL 1.1)
-- **Noto Sans Linear A** — Google Fonts (SIL OFL 1.1)
+- **Noto Sans Linear A** & **Noto Sans Meroitic** — Google Fonts (SIL OFL 1.1)
 - **MarkByblosScript** & **MarkRongoRongo** — ClueSurf (SIL OFL 1.1), built from Dunand 1945 and Barthel 1958 drawings
 - Corpus provenance, SigLA CC BY-NC-SA credit lines, and scholarly citations live inside each individual laboratory's `LICENSE` / `NOTICE` / `REPORT.md`.
 

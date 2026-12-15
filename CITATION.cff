@@ -8,7 +8,7 @@ authors:
 repository-code: "https://github.com/KubaFracek/ancient-scripts-decipherment-lab"
 url: "https://github.com/KubaFracek/ancient-scripts-decipherment-lab"
 abstract: >-
-  Master Research Hub linking four blind-validated computational decipherment labs: Khitan Small Script (19 inscriptions, 70.4% strict-blind semantic reading), Minoan Linear A, Byblos Pseudo-Hieroglyphic, and Rongorongo.
+  Master Research Hub linking five blind-validated computational decipherment labs: Khitan Small Script (19 inscriptions, 70.4% strict-blind semantic reading), Minoan Linear A, Byblos Pseudo-Hieroglyphic, Rongorongo, and Meroitic (EXP00-EXP32, 428 clean inscriptions, 15-language NES vs. Afro-Asiatic showdown).
 keywords:
   - computational-linguistics
   - decipherment
@@ -18,6 +18,7 @@ keywords:
   - linear-a
   - khitan
   - rongorongo
+  - meroitic
 license: MIT
-version: "2.0.0"
-date-released: "2026-12-14"
+version: "2.1.0"
+date-released: "2026-12-15"

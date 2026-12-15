@@ -10,3 +10,6 @@
 [submodule "labs/rongorongo"]
 	path = labs/rongorongo
 	url = https://github.com/KubaFracek/rongorongo-decipherment-lab.git
+[submodule "labs/meroitic"]
+	path = labs/meroitic
+	url = https://github.com/KubaFracek/meroitic-decipherment-lab.git
