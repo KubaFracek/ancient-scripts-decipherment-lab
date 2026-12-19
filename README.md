@@ -2,21 +2,28 @@
 
 ![Ancient Scripts, five writing systems studied by Jakub Frąckiewicz](assets/collection.png)
 
-**How much can we learn from a text before we can translate it?** Look at the same passage on two tablets, check whether a list of quantities adds up, or follow a sign through several copies of an inscription. Each lab pairs a visual guide with the data and Python code behind one of these questions.
+Two tablets from Rapa Nui share a passage. What changes between the copies? On Crete, do the quantities on a tablet add up? Each lab pairs an illustrated guide with the inscriptions and Python code behind the study.
 
-[Five labs](#ancient-writing-systems) · [Visual atlas](#visual-atlas) · [Reproduce a study](#reproduce-a-study) · [Contribute](CONTRIBUTING.md) · [Cite](CITATION.cff)
+[Historical Ciphers](https://github.com/KubaFracek/historical-cipher-decipherment-lab#letters) · [Five labs](#ancient-writing-systems) · [Visual atlas](#visual-atlas) · [Reproduce a study](#reproduce-a-study) · [Contribute](CONTRIBUTING.md) · [Cite](CITATION.cff)
 
 ## Ancient writing systems
 
-| Writing system | Research question | Resources |
-|---|---|---|
-| **[Byblos](https://github.com/KubaFracek/byblos-decipherment-lab)** | Where does the pattern of signs change on tablet d? | [Guide](https://github.com/KubaFracek/byblos-decipherment-lab/blob/main/assets/byblos_script_primer_plates.png) · [Study](https://github.com/KubaFracek/byblos-decipherment-lab/blob/main/experiments/exp06_tablet_d_deep_structure/notes.md) |
-| **[Khitan Small Script](https://github.com/KubaFracek/khitan-small-script-decipherment-lab)** | How do signs combine into blocks on a stone inscription? | [Guide](https://github.com/KubaFracek/khitan-small-script-decipherment-lab/blob/main/assets/khitan_how_to_read_step_by_step.png) · [Study](https://github.com/KubaFracek/khitan-small-script-decipherment-lab/blob/main/experiments/exp24_wsd_and_reader_v3/notes.md) |
-| **[Linear A](https://github.com/KubaFracek/linear-a-decipherment-lab)** | Does the same formula recur at different sites? | [Guide](https://github.com/KubaFracek/linear-a-decipherment-lab/blob/main/assets/lineara_script_primer_plates.png) · [Study](https://github.com/KubaFracek/linear-a-decipherment-lab/blob/main/experiments/exp02_minoan_morphology_and_libation/notes.md) |
-| **[Meroitic](https://github.com/KubaFracek/meroitic-decipherment-lab)** | Which word endings recur in funerary and royal texts? | [Guide](https://github.com/KubaFracek/meroitic-decipherment-lab/blob/main/assets/plate1_meroitic_script_primer_and_morphology.png) · [Study](https://github.com/KubaFracek/meroitic-decipherment-lab/blob/main/experiments/exp01_morphology_and_suffix_segmentation/notes.md) |
-| **[Rongorongo](https://github.com/KubaFracek/rongorongo-decipherment-lab)** | What changes between parallel passages on tablets H and P? | [Guide](https://github.com/KubaFracek/rongorongo-decipherment-lab/blob/main/assets/rongorongo_script_primer_plates.png) · [Study](https://github.com/KubaFracek/rongorongo-decipherment-lab/blob/main/experiments/exp02_structural_analysis/notes.md) |
+**[Byblos](https://github.com/KubaFracek/byblos-decipherment-lab)** · [Guide](https://github.com/KubaFracek/byblos-decipherment-lab/blob/main/assets/byblos_script_primer_plates.png) · [Study](https://github.com/KubaFracek/byblos-decipherment-lab/blob/main/experiments/exp06_tablet_d_deep_structure/notes.md)<br>
+Where does the pattern of signs change on tablet d?
 
-The five signs on the cover are separate type specimens in table order. Select a lab for its latest work, **Guide** for an illustrated introduction or **Study** for the experiment notes.
+**[Khitan Small Script](https://github.com/KubaFracek/khitan-small-script-decipherment-lab)** · [Guide](https://github.com/KubaFracek/khitan-small-script-decipherment-lab/blob/main/assets/khitan_how_to_read_step_by_step.png) · [Study](https://github.com/KubaFracek/khitan-small-script-decipherment-lab/blob/main/experiments/exp24_wsd_and_reader_v3/notes.md)<br>
+How do signs combine into blocks on a stone inscription?
+
+**[Linear A](https://github.com/KubaFracek/linear-a-decipherment-lab)** · [Guide](https://github.com/KubaFracek/linear-a-decipherment-lab/blob/main/assets/lineara_script_primer_plates.png) · [Study](https://github.com/KubaFracek/linear-a-decipherment-lab/blob/main/experiments/exp02_minoan_morphology_and_libation/notes.md)<br>
+Does the same formula recur at different sites?
+
+**[Meroitic](https://github.com/KubaFracek/meroitic-decipherment-lab)** · [Guide](https://github.com/KubaFracek/meroitic-decipherment-lab/blob/main/assets/plate1_meroitic_script_primer_and_morphology.png) · [Study](https://github.com/KubaFracek/meroitic-decipherment-lab/blob/main/experiments/exp01_morphology_and_suffix_segmentation/notes.md)<br>
+Which word endings recur in funerary and royal texts?
+
+**[Rongorongo](https://github.com/KubaFracek/rongorongo-decipherment-lab)** · [Guide](https://github.com/KubaFracek/rongorongo-decipherment-lab/blob/main/assets/rongorongo_script_primer_plates.png) · [Study](https://github.com/KubaFracek/rongorongo-decipherment-lab/blob/main/experiments/exp02_structural_analysis/notes.md)<br>
+What changes between parallel passages on tablets H and P?
+
+The five signs on the cover follow the same order as the list. Each is a separate example from the lab’s typeface.
 
 ## A first comparison
 
@@ -53,7 +60,7 @@ Open the selected lab's README for its environment and commands. Check which ins
 
 ### Rebuild the illustrations
 
-On Windows, use Python 3.10 or later with Georgia, Segoe UI, Times New Roman and the fonts in the submodules. The [cover renderer](src/render_covers.py) writes the six covers, sharing images and five-script plate to the directory you specify. The atlas renderer replaces its original plate, so run it in a clean clone.
+On Windows, use Python 3.10 or later with Georgia, Segoe UI, Times New Roman and the fonts in the submodules. The [cover renderer](src/render_covers.py) writes the six Ancient Scripts covers, the Historical Ciphers cover, matching sharing images and the five-script plate to the directory you specify. The atlas renderer replaces its original plate, so run it in a clean clone.
 
 ```bash
 python -m pip install -r requirements.txt
