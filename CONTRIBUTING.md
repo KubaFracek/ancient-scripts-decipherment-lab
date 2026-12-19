@@ -1,35 +1,18 @@
-# Contributing
+# Contributing to Ancient Scripts
 
-Thank you for your interest in this computational epigraphy laboratory.
+This repository holds the collection index and illustrations. Each of the [five labs](README.md#ancient-writing-systems) maintains its own corpus, code and reports.
 
-## Ground Rules
+## Where to contribute
 
-1. **No speculative decipherment PRs.** Claims must be backed by a frozen blind
-   holdout, permutation nulls, and calibrated positive/negative controls.
-2. **Deterministic seeds.** Use the repository seed documented in `README.md`
-   / `data/processed/splits.json`. Do not unseal blind holdouts in exploratory work.
-3. **Reproducibility.** Every experiment folder should emit `metrics.json`,
-   `notes.md`, and (where relevant) figures.
+- For a broken link, a credit correction or a problem with an illustration, open an issue here. Include the page, the affected section and a source for any correction.
+- For a sign, reading or experiment, open an issue in the relevant lab. Cite the object, line and edition. Explain what you observed and which parts of the interpretation remain uncertain.
+- For a new experiment, follow the lab's own contributor guide. Describe the data split, baseline and controls. Keep the held-out material separate from model development.
 
-## Development Setup
+## Check a collection change
 
-```bash
-python -m pip install -r requirements.txt
-python run_all.py   # or the lab-specific entrypoint listed in README.md
-```
+1. Follow the [setup instructions](README.md#reproduce-a-study) to get the pinned lab revisions.
+2. Check local links and images. Confirm that each external link still reaches the intended lab.
+3. For renderer changes, inspect the output at full width and at phone width. Use a clean clone when regenerating tracked plates.
+4. Run `git diff --check` and `python -m compileall -q src`. Keep submodule revisions unchanged unless the pull request explicitly updates the pins.
 
-## Pull Requests
-
-1. Fork and create a feature branch from `main`.
-2. Keep changes scoped (one experiment / one fix).
-3. Update `REPORT.md` only when methodology or verified findings change.
-4. Open a PR using the pull-request template and link related issues.
-
-## Reporting Issues
-
-Use the issue templates. For security-sensitive corpus or credential issues,
-follow [`SECURITY.md`](SECURITY.md).
-
-## Code of Conduct
-
-Participation is governed by [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md).
+See the [code of conduct](CODE_OF_CONDUCT.md) and [security policy](SECURITY.md).

@@ -1,9 +1,9 @@
 # Third-Party Notices
 
 ## Epigraphic Fonts (SIL Open Font License 1.1)
-Rendered by `src/render_master_atlas.py` and shipped in the sibling laboratories:
+The cover, specimen and atlas renderers use typefaces distributed in the individual labs.
 - BabelStone Khitan Small Linear (Andrew West)
-- Noto Sans Linear A (Google Fonts)
+- Noto Sans Linear A and Noto Sans Meroitic (Google Fonts)
 - MarkByblosScript / MarkRongoRongo (ClueSurf)
 
 Do not sell the fonts by themselves. See each laboratory for full OFL text.
@@ -13,3 +13,4 @@ Do not sell the fonts by themselves. See each laboratory for full OFL text.
 - https://github.com/KubaFracek/linear-a-decipherment-lab
 - https://github.com/KubaFracek/byblos-decipherment-lab
 - https://github.com/KubaFracek/rongorongo-decipherment-lab
+- https://github.com/KubaFracek/meroitic-decipherment-lab

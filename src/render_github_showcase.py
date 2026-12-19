@@ -1,20 +1,12 @@
-"""Render GitHub Profile Hero Banner & Visual Explainer Infographic using ALL FOUR
-authentic epigraphic typefaces (Khitan Small Linear, Noto Sans Linear A,
-MarkByblosScript, MarkRongoRongo) — zero AI-garbled glyphs!
-
-Outputs:
-  1. D:/Dev/BYBLOS/KubaFracek/assets/banner-epigraphy.png
-  2. D:/Dev/BYBLOS/ancient-scripts-decipherment-lab/assets/how_it_works_visual_explainer.png
-  3. D:/Dev/BYBLOS/KubaFracek/assets/ancient-scripts-showcase.png (synchronized copy)
-"""
+"""Render the original four-script explainer and profile graphics to build/legacy."""
 from __future__ import annotations
 
 import json
 import pathlib
 from PIL import Image, ImageDraw, ImageFont
 
-HUB = pathlib.Path(r"D:\Dev\BYBLOS\ancient-scripts-decipherment-lab")
-PROFILE = pathlib.Path(r"D:\Dev\BYBLOS\KubaFracek")
+HUB = pathlib.Path(__file__).resolve().parents[1]
+OUTPUT = HUB / "build" / "legacy"
 
 KHITAN_FONT = HUB / "labs" / "khitan-small-script" / "assets" / "fonts" / "KhitanSmallLinear.ttf"
 LINEARA_FONT = HUB / "labs" / "linear-a" / "assets" / "fonts" / "NotoSansLinearA-Regular.ttf"
@@ -168,7 +160,7 @@ def build_hero_banner(byb_map: dict[str, str], ron_map: dict[str, str]) -> None:
         draw.text((px + 76, py0 + 13), title, font=f_sans(17, bold=True), fill="#F7F4EA")
         draw.text((px + 76, py0 + 40), sub, font=f_sans(13), fill="#A7BCD6")
 
-    out = PROFILE / "assets" / "banner-epigraphy.png"
+    out = OUTPUT / "banner-epigraphy.png"
     img.save(out)
     print(f"Saved {out}")
 
@@ -330,14 +322,15 @@ def build_visual_explainer(byb_map: dict[str, str], ron_map: dict[str, str]) -> 
         f_sans(13, italic=True), "#555555",
     )
 
-    out1 = HUB / "assets" / "how_it_works_visual_explainer.png"
-    out2 = PROFILE / "assets" / "ancient-scripts-showcase.png"
+    out1 = OUTPUT / "how_it_works_visual_explainer.png"
+    out2 = OUTPUT / "ancient-scripts-showcase.png"
     img.save(out1)
     img.save(out2)
     print(f"Saved {out1} and {out2}")
 
 
 if __name__ == "__main__":
+    OUTPUT.mkdir(parents=True, exist_ok=True)
     byb = load_mapping(BYBLOS_MAP)
     ron = load_mapping(RONGO_MAP)
     build_hero_banner(byb, ron)
