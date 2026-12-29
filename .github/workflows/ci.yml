@@ -7,24 +7,33 @@ on:
     branches: [main]
 
 jobs:
-  compile:
+  verify:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          submodules: recursive
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
-      - name: Byte-compile Python sources
-        run: python -m compileall -q -f src experiments || python -m compileall -q -f .
-      - name: Sanity-check community files
+          pip install -r requirements.txt numpy scipy matplotlib scikit-learn
+      - name: Byte-compile root renderers
+        run: python -m compileall -q -f src
+      - name: Run unit tests across all five labs
         run: |
-          test -f README.md
-          test -f LICENSE
-          test -f CITATION.cff
-          test -f CODE_OF_CONDUCT.md
-          test -f CONTRIBUTING.md
-          test -f SECURITY.md
+          for lab in byblos khitan-small-script linear-a meroitic rongorongo; do
+            echo "=== Testing labs/$lab ==="
+            (cd "labs/$lab" && python -m unittest discover -s tests -v)
+          done
+      - name: Sanity-check community & documentation files
+        run: |
+          for f in README.md LICENSE LICENSE-ASSETS CITATION.cff CODE_OF_CONDUCT.md CONTRIBUTING.md SECURITY.md AGENTS.md CLAUDE.md; do
+            test -f "$f"
+          done
+          test -f assets/collection.png
+          test -f assets/specimens.png
+          test -f assets/master_four_scripts_atlas.png
+          test -f assets/how_it_works_visual_explainer.png
