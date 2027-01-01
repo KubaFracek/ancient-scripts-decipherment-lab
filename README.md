@@ -1,6 +1,7 @@
 # Ancient Scripts Decipherment Lab
 
 [![CI](https://github.com/KubaFracek/ancient-scripts-decipherment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/KubaFracek/ancient-scripts-decipherment-lab/actions/workflows/ci.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25842341.svg)](https://doi.org/10.5281/zenodo.25842341)
 [![Code License: MIT](https://img.shields.io/badge/code%20license-MIT-blue.svg)](LICENSE)
 [![Plates & Docs: CC BY 4.0](https://img.shields.io/badge/plates%20%26%20docs-CC%20BY%204.0-lightgrey.svg)](LICENSE-ASSETS)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB.svg)](requirements.txt)
